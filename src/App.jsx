@@ -17,11 +17,11 @@ function App() {
       <VideoSection />
       <CompaniesSection />
       <AlumniSection />
-    <About/>
-    <Achievements/>
-    <Enrollments/>
-    <Learning/>
-    <WhoShouldJoin/>
+      <About />
+      <Achievements />
+      <Enrollments />
+      <Learning />
+      <WhoShouldJoin />
     </>
   )
 }

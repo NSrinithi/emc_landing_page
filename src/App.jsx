@@ -1,3 +1,4 @@
+
 import AlumniSection from "./components/AluminiSection"
 import CompaniesSection from "./components/CompaniesSection"
 import HeroSection from "./components/HeroSection"
@@ -8,6 +9,13 @@ import Achievements from "./middle/Achievements"
 import Enrollments from "./middle/Enrollments"
 import Learning from "./middle/Learning"
 import WhoShouldJoin from "./middle/WhoShouldJoin"
+
+import Mentor from "./Component/Mentor"
+import StudFeedback from "./Component/StudFeedback"
+import Logos from "./Component/Logos"
+import Questions from "./Component/FAQ"
+import AboutOurProgram from "./Component/AboutOurProgram"
+import Footer from "./Component/Footer"
 function App() {
 
   return (
@@ -22,6 +30,12 @@ function App() {
       <Enrollments />
       <Learning />
       <WhoShouldJoin />
+      <Mentor/>
+      <StudFeedback/>
+      <Logos/>
+      <Questions/>
+      <AboutOurProgram/>
+      <Footer/>
     </>
   )
 }

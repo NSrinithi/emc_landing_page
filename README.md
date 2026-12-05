@@ -1,16 +1,64 @@
-# React + Vite
+# EMC UI/UX Design Masterclass
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page for the EMC UI/UX Design Masterclass, built as a collaborative team project using React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- Lucide React
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive landing page
+- Course introduction and achievements
+- Enrollment and pricing section
+- Interactive course curriculum accordion
+- Mentor and student feedback sections
+- FAQ and footer sections
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/NSrinithi/emc_landing_page.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd emc_landing_page
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Team Project
+
+Developed collaboratively as part of the EMC UI/UX Masterclass project.
+
+---
+
+**EMC – Error Makes Clever**

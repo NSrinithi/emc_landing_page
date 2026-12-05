@@ -23,7 +23,7 @@ html{
 
 .animate-brand-scroll:hover {
   animation-play-state: paused;
-
+}
 .manrope-style {
   font-family: "Manrope", sans-serif;
   font-optical-sizing: auto;

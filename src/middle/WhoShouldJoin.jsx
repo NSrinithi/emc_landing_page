@@ -40,24 +40,24 @@ function WhoShouldJoin() {
         }
     ];
     return (
-        <div className="px-3 py-10 sm:px-5 md:px-12 md:py-16 manrope-style" style={{
+        <section className="px-3 py-10 sm:px-5 md:px-12 md:py-16 manrope-style" style={{
             background: "linear-gradient(100deg, #26320f 0%, #062b2b 25%, #0b082b 55%, #10072d 75%, #12302f 100%)"
         }}>
-            <div className="text-2xl sm:text-3xl md:text-4xl font-semibold text-white">
+            <header className="text-2xl sm:text-3xl md:text-4xl font-semibold text-white">
                 <h1>Who Should Join <br /> This Course ?</h1>
-            </div>
+            </header>
             <div className="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
                 {audiences.map((audience) => (
-                    <div key={audience.id} className={`flex flex-col gap-3 justify-start ${audience.cardColor} rounded-2xl p-5 hover:scale-105 transition-transform duration-300`}>
+                    <article key={audience.id} className={`flex flex-col gap-3 justify-start ${audience.cardColor} rounded-2xl p-5 hover:scale-105 transition-transform duration-300`}>
                         <div className={`flex items-center justify-center w-12 h-12 rounded-full ${audience.color}`}>
                             <audience.icon size={24} color="white" />
                         </div>
                         <h2 className="text-sm md:text-lg font-semibold text-white">{audience.title}</h2>
                         <p className="text-[15px] md:text-base text-gray-300">{audience.description}</p>
-                    </div>
+                    </article>
                 ))}
             </div>
-        </div>
+        </section>
     )
 }
 export default WhoShouldJoin;

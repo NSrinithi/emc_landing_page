@@ -38,17 +38,17 @@ function Achievements() {
         description: "Build clickable prototypes with smooth navigation flows ready for testing, presentation, and portfolio showcase."
     }];
     return(
-        <div className="px-5 py-16 md:px-12 bg-gray-50 manrope-style">
-            <div className="text-center mb-8">
+        <section className="px-5 py-16 md:px-12 bg-gray-50 manrope-style">
+            <header className="text-center mb-8">
                 <h1 className="text-2xl md:text-4xl font-bold mb-4">What You'll Achieve in 21 Days!!</h1>
                 <p>A complete, structured, and practical learning experience designed to help you go from <br/>beginner to job-ready full-stack developer with full clarity and confidence.</p>
-            </div>
+            </header>
             <div className="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-6">
                 {cards.map((card)=>(
                     <Card key={card.id} image={card.image} title={card.title} description={card.description}/>
                 ))}
             </div>
-        </div>
+        </section>
     )
 }
 export default Achievements;

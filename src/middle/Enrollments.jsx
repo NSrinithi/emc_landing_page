@@ -5,14 +5,14 @@ import face3 from "../assets/face3.png";
 import face4 from "../assets/face4.png";
 function Enrollments() {
     return (
-        <div className="px-5 py-16 md:px-12 manrope-style" style={{
+        <section className="px-5 py-16 md:px-12 manrope-style" style={{
             background: "linear-gradient(100deg, #26320f 0%, #062b2b 25%, #0b082b 55%, #10072d 75%, #12302f 100%)"
         }}
         >
-            <div className="text-left text-white">
+            <header className="text-left text-white">
                 <h1 className="text-2xl sm:text-3xl font-bold mb-2">Enrollment is now open for you to begin</h1>
                 <p>Boost your coding skills with daily sessions - get interview-ready with confidence!</p>
-            </div>
+            </header>
             <div className="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-5 text-white mt-6 items-stretch">
                 <div className="md:col-span-2 grid grid-rows-[auto_1fr] gap-5 h-full">
                     <div className="bg-white/10 rounded-xl grid grid-cols-3 gap-1 px-4 py-6">
@@ -56,8 +56,8 @@ function Enrollments() {
                         </div>
                     </div>
                 </div>
-                <div className="bg-white/10 rounded-2xl  px-5 py-8">
-                    <h1 className="text-2xl font-semibold">Full Access Plan</h1>
+                <article className="bg-white/10 rounded-2xl  px-5 py-8">
+                    <h3 className="text-2xl font-semibold">Full Access Plan</h3>
                     <div className="flex flex-row gap-4 items-center mt-3 relative">
                         <p className="text-lg line-through">₹9,999</p>
                         <p className="text-4xl font-bold">₹5,999/-</p>
@@ -98,14 +98,14 @@ function Enrollments() {
                         </div>
                         <p className="text-sm">Are already Enrolled for this weeks</p>
                     </div>
-                </div>
+                </article>
             </div>
             <div className="flex justify-center mt-8">
                 <button className="cursor-pointer bg-white text-gray-900 px-8 py-3 rounded-md font-semibold hover:bg-gray-200 transition-colors duration-300">
                     Reserve Your Spot Now
                 </button>
             </div>
-        </div>
+        </section>
     )
 }
 export default Enrollments;

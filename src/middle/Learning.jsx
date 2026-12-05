@@ -135,16 +135,16 @@ function Learning() {
         setActiveModule(activeModule === id ? null : id)
     }
     return (
-        <div className="px-3 py-10 sm:px-5 md:px-12 md:py-16 manrope-style">
-            <div className="text-center mt-8">
+        <section className="px-3 py-10 sm:px-5 md:px-12 md:py-16 manrope-style">
+            <header className="text-center mt-8">
                 <h1 className="text-2xl sm:text-3xl md:text-4xl font-semibold">Here's What You'll be Learning</h1>
                 <p className="text-sm mt-3">
                     Learn A to Z of UI/UX Designing with both practical and theoretical concepts.
                 </p>
-            </div>
+            </header>
             <div className="mx-auto max-w-5xl gap-2 border rounded-xl border-gray-200 mt-8">
                 {learningModules.map((module) => (
-                    <div key={module.id} className="border-b border-gray-200">
+                    <article key={module.id} className="border-b border-gray-200">
                         <button onClick={() => toggleModule(module.id)} className="cursor-pointer w-full flex justify-between items-center px-3 md:px-4 py-4 md:py-3">
                             <div className="flex flex-row items-center gap-2 sm:gap-3 flex-1 min-w-0">
                                 {activeModule === module.id ? <ChevronUp size={20} className="shrink-0"/> : <ChevronDown size={20} className="shrink-0" />}
@@ -176,7 +176,7 @@ function Learning() {
                                 </ul>
                             </div>
                         )}
-                    </div>
+                    </article>
                 ))}
             </div>
             <div className="flex mt-8 justify-center">
@@ -184,7 +184,7 @@ function Learning() {
                     background: "linear-gradient(100deg, #26320f 0%, #062b2b 25%, #0b082b 55%, #10072d 75%, #12302f 100%)"
                 }}>Reserve Your Spot Now</button>
             </div>
-        </div>
+        </section>
     )
 }
 export default Learning;

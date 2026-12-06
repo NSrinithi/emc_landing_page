@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import introVideo from "../assets/video.mp4";
-import logo from "../assets/logo.png";
+import logo from "../assets/Logo.png";
 
 export default function VideoSection() {
     const videoRef = useRef(null);

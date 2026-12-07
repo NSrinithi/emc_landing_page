@@ -17,21 +17,24 @@ function Footer(){
 
             {/* Heading */}
             <div className='relative'>
-            <h1 className='text-4xl py-5 md:text-7xl lg:text-[7rem] w-full text-center font-semibold text-[#3c372b]'>
-                ERROR MAKES CLE<span className='text-6xl md:text-9xl lg:text-[11rem] text-yellow-500'>V</span>ER
-                <div className='absolute top-6 md:top-7 lg:top-10 right-6 md:right-11 lg:right-29'>
-                    <img src={Arrow} alt="Arrow" className='w-10 md:w-23' />
-                </div>
-                <div className='absolute top-8 md:top-12 lg:top-15 right-5 md:right-8 lg:right-25'>
-                    <img src={Victory} alt="Victory text" className='w-5 md:w-8'/>
-                </div>
+            <h1 className='py-5 leading-tight text-[min(7vw,7rem)] text-center font-semibold text-[#3c372b]'>
+                <span className='whitespace-nowrap'>ERROR MAKES</span>{' '} 
+                <span className='whitespace-nowrap'>CLE
+                <span className='relative inline-block leading-none text-yellow-500 text-[1.5em]'>V
+                <span className='absolute left-full top-1 md:top-2 block w-[0.9em]'>
+                    <img src={Arrow} alt="Arrow" className='w-full' />
+                    <img src={Victory} alt="Victory text" className='absolute right-0 top-0.5 md:top-2 lg:top-4 w-[0.28em] mt-1'/>
+                </span>
+                </span>
+                ER
+                </span>
             </h1>
             </div>
             
-            <div className='flex flex-col text-sm md:text-base md:flex-row justify-between items-start md:items-center gap-3 md:gap-8 mx-2 md:mx-5 lg:mx-20'>
-                
+            <div className='flex flex-col text-sm md:text-base lg:flex-row justify-between items-start gap-8 mx-4 md:mx-8 lg:mx-20'>
+
             {/* links */}
-            <section className='flex gap-3 md:gap-15 justify-around'>
+            <section className='grid grid-cols-2 md:grid-cols-4 w-full gap-x-6 gap-y-8 lg:flex-1'>
                 <article className='flex flex-col gap-2'>
                     <a href="#" className='font-semibold hover:text-taupe-500'>Product</a>
                     <a href="#" className='font-semibold hover:text-taupe-500'>Sitemap</a>
@@ -68,24 +71,22 @@ function Footer(){
             </section>
 
             {/* Badges */}
-            <section className='flex flex-col text-sm md:text-base w-fit gap-2 font-semibold'>
-                <article className='border-taupe-600 border-2 inline-flex gap-2 p-2 rounded-xl'>
-                    <div className='relative'>
-                        <img src={badgeOne} alt="Product Hunt Badge" />
-                        <div className='absolute top-0 left-9'>
-                            <h3 className='text-center'>Featured <br /> by Product Hunt</h3>
-                        </div>
+            <section className='grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 w-full lg:w-72 font-semibold'>
+                <article className='flex items-center justify-center h-24 border-2 border-taupe-600 rounded-xl p-2'>
+                    <div className='relative w-fit'>
+                        <img src={badgeOne} alt="Product Hunt Badge" className='h-16 w-auto' />
+                        <h3 className='absolute inset-0 flex items-center justify-center text-center text-xs md:text-base leading-tight'>Featured <br /> by Product Hunt</h3>
                     </div>
                 </article>
-                <article className='border-taupe-600 border-2 inline-flex gap-2 p-2 rounded-xl'>
-                    <img src={badgeTwo} alt="G2 Badge" />
+                <article className='flex items-center gap-3 h-24 border-2 border-taupe-600 rounded-xl p-3'>
+                    <img src={badgeTwo} alt="G2 Badge" className='h-14 w-auto' />
                     <div>
                         <div className="text-red-500">★ ★ ★ ★ ★</div>
                         <h3>Honored by G2</h3>
                     </div>
                 </article>
-                <article className='border-taupe-600 border-2 inline-flex gap-2 p-2 rounded-xl'>
-                    <img src={badgeThree} alt="Capterra Badge" />
+                <article className='flex items-center gap-3 h-24 border-2 border-taupe-600 rounded-xl p-3'>
+                    <img src={badgeThree} alt="Capterra Badge" className='h-14 w-auto' />
                     <div>
                         <div className="text-orange-400">★ ★ ★ ★ ★</div>
                         <h3>Capterra admitted</h3>
@@ -95,9 +96,9 @@ function Footer(){
             
             </div>
 
-            <div className='flex flex-col text-sm md:text-base md:flex-row mx-2 md:mx-5 lg:mx-20 mt-8 lg:mt-10 justify-between items-start gap-5 md:items-center'>
+            <div className='flex flex-col text-sm md:text-base md:flex-row mx-4 md:mx-8 lg:mx-20 mt-8 lg:mt-10 justify-between items-start gap-5 md:items-center'>
             {/* Copyright and Legal Links */}
-            <section className='flex flex-col md:flex-row gap-1 lg:gap-4'>
+            <section className='flex flex-wrap items-center gap-x-4 gap-y-1'>
                 <p className='font-semibold'>© 2023 FlowMapp</p>
                 <ul>
                     <li className='list-disc list-inside'>
@@ -114,7 +115,7 @@ function Footer(){
             </section>
 
             {/* Social Links */}
-            <section className='flex gap-2'>
+            <section className='flex gap-2 shrink-0'>
                 <img src={X} alt="X platform" />
                 <img src={Medium} alt="Medium platform" />
                 <img src={LinkedIn} alt="Linked platform" />

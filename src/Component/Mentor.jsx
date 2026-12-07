@@ -10,7 +10,7 @@ function Mentor(){
 
     return(
         <div className="bg-[#f6f5f4]  font-['Inter']">
-            <div className="p-5 md:p-8 lg:p-10 mx-5 md:mx-10 lg:mx-20">
+            <div className="p-5 md:p-8 lg:p-10 mx-1 md:mx-10 lg:mx-20">
 
                 {/* Heading */}
                 <article className="text-center">
@@ -18,15 +18,15 @@ function Mentor(){
                     <p className="text-[1rem] md:text-xl lg:text-2xl text-[#4b5058] mt-5">Get an exclusive chance to learn directly from India's best <br className="hidden md:block" /> Digital Marketing experts, Growth Hackers, CMOs, LIVE and Online.</p>
                 </article>
 
-                <section className='bg-white rounded-xl p-5 mx-10 flex flex-col lg:flex-row items-center gap-6 my-10'>
+                <section className='bg-white rounded-xl p-3 md:p-5 flex flex-col lg:flex-row items-center gap-6 my-10'>
 
                     {/* Mentor Image */}
-                    <article className='bg-[#ebe7e2] w-72 md:w-96 lg:w-85 relative shrink-0 rounded-md'>
-                        <img className='w-full h-100 md:h-120 lg:h-108 p-3 object-cover'
+                    <article className='bg-[#ebe7e2] w-60 md:w-96 lg:w-85 relative rounded-md'>
+                        <img className='w-full h-90 md:h-120 p-3 lg:h-108 object-cover'
                          src={MentorImg} alt="Mentor Image" />
                         
                         {/* Students Badge */}
-                        <div className='bg-white rounded-md absolute flex gap-1 items-center bottom-9 left-6 md:left-18 lg:left-12 px-3 py-2'>
+                        <div className='bg-white rounded-md absolute flex gap-1 items-center bottom-9 left-4 md:left-18 lg:left-12 px-1 md:px-3 py-2'>
                             <section className='flex items-center shrink-0'>
                                     <img src={Person1} alt="Person Image" />
                                     <img src={Person2} alt="Person Image" className='-ml-2'/>

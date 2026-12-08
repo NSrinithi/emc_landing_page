@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { motion } from "framer-motion";
 
 function Questions(){
 
@@ -54,7 +55,12 @@ function Questions(){
                             {
                                 faq.map((item,index)=>{
                                     return (
-                                    <div key={index} className="bg-white border-2 border-gray-200 mb-3 md:mr-10 rounded-lg hover:cursor-pointer">
+                                    <motion.div 
+                                    initial={{ opacity: 0, y: 25 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 0.5, delay: index * 0.1 }}
+                                    key={index} className="bg-white border-2 border-gray-200 mb-3 md:mr-10 rounded-lg hover:cursor-pointer">
                                         
                                         {/* Question */}
                                         <article className="flex justify-between items-center p-3"
@@ -71,7 +77,7 @@ function Questions(){
                                                 </article>
                                             )
                                         }
-                                    </div>
+                                    </motion.div>
                                 )})
                             }
                         </div>

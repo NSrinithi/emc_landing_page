@@ -71,7 +71,7 @@ export default function VideoSection() {
     return (
         <section
             id="video-preview"
-            className="relative mx-auto w-full max-w-[1440px] px-6 pt-12 pb-12 font-sans antialiased md:px-[136px] md:pt-16"
+            className="relative mx-auto w-full max-w-360 px-6 pt-12 pb-12 font-sans antialiased md:px-34 md:pt-16"
         >
             {/* Narrower-Width, Taller-Height Rounded Blue Glow Above Top of Video */}
             <div
@@ -80,11 +80,11 @@ export default function VideoSection() {
                     background:
                         "radial-gradient(50% 55% at 50% 50%, rgba(59, 130, 246, 0.56) 0%, rgba(96, 165, 250, 0.46) 52%, rgba(147, 197, 253, 0.24) 78%, transparent 100%)",
                 }}
-                className="pointer-events-none absolute top-0 left-1/2 z-0 h-52 w-[72%] max-w-[780px] -translate-x-1/2 rounded-[999px] blur-3xl md:top-1 md:h-64"
+                className="pointer-events-none absolute top-0 left-1/2 z-0 h-52 w-[72%] max-w-195 -translate-x-1/2 rounded-[999px] blur-3xl md:top-1 md:h-64"
             />
 
             {/* Rounded 32px Video Frame */}
-            <div className="relative z-10 mx-auto aspect-video max-h-[680px] w-full max-w-[1174px] overflow-hidden rounded-[32px] border border-white/80 bg-[#111827] shadow-[0_20px_50px_rgba(15,23,42,0.12)]">
+            <div className="relative z-10 mx-auto aspect-video max-h-170 w-full max-w-293.5 overflow-hidden rounded-4xl border border-white/80 bg-[#111827] shadow-[0_20px_50px_rgba(15,23,42,0.12)]">
                 <video
                     ref={videoRef}
                     src={introVideo}
@@ -107,7 +107,7 @@ export default function VideoSection() {
                 </div>
 
                 {/* Bottom Controls */}
-                <div className="absolute right-0 bottom-0 left-0 z-20 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-4 pt-6 pb-3 text-white md:px-6 md:pb-4">
+                <div className="absolute right-0 bottom-0 left-0 z-20 bg-linear-to-t from-black/85 via-black/45 to-transparent px-4 pt-6 pb-3 text-white md:px-6 md:pb-4">
                     <div
                         onClick={handleSeek}
                         role="slider"

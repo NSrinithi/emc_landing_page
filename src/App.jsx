@@ -9,7 +9,7 @@ import Achievements from "./middle/Achievements"
 import Enrollments from "./middle/Enrollments"
 import Learning from "./middle/Learning"
 import WhoShouldJoin from "./middle/WhoShouldJoin"
-
+import ScrollProgress from "./Component/ScrollProgress"
 import Mentor from "./Component/Mentor"
 import StudFeedback from "./Component/StudFeedback"
 import Logos from "./Component/Logos"
@@ -20,6 +20,7 @@ function App() {
 
   return (
     <>
+      <ScrollProgress/>
       <Navbar />
       <HeroSection />
       <VideoSection />

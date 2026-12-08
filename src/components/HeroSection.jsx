@@ -1,5 +1,6 @@
 import aiLogo from "../assets/ai.png";
 import figmaLogo from "../assets/figma.png";
+import { motion } from "framer-motion";
 
 export default function HeroSection() {
     return (
@@ -9,7 +10,11 @@ export default function HeroSection() {
         >
             <div className="relative z-10 mx-auto flex max-w-[960px] flex-col items-center text-center">
                 {/* Larger Headline Only with AI / Figma Icons */}
-                <h1 className="text-[44px] leading-[1.18] font-bold tracking-[-0.025em] text-[#111827] sm:text-[52px] md:text-[60px]">
+                <motion.h1
+                 initial={{ opacity: 0, y: 50 }}
+                 animate={{ opacity: 1, y: 0 }}
+                 transition={{ duration: 1, ease: "easeOut" }}
+                 className="text-[44px] leading-[1.18] font-bold tracking-[-0.025em] text-[#111827] sm:text-[52px] md:text-[60px]">
                     <span className="inline-flex flex-wrap items-center justify-center gap-3">
                         <span>Master UI/UX Design with</span>
                         <img
@@ -30,20 +35,32 @@ export default function HeroSection() {
                             <span className="-ml-0.5">igma</span>
                         </span>
                     </span>
-                </h1>
+                </motion.h1>
 
                 {/* Subtitle & Description */}
-                <p className="mt-6 text-[20px] leading-[28px] font-semibold text-[#C84B31] sm:text-[22px] md:text-[24px]">
+                <motion.p 
+                initial={{ opacity: 0, y: 25 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.4 }}
+                className="mt-6 text-[20px] leading-[28px] font-semibold text-[#C84B31] sm:text-[22px] md:text-[24px]">
                     Beginner to Portfolio - Ready Designer
-                </p>
+                </motion.p>
 
-                <p className="mt-3 max-w-[640px] text-[15.5px] leading-[24px] font-normal text-[#6B7280] md:text-[17px] md:leading-[26px]">
+                <motion.p 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.6 }}
+                className="mt-3 max-w-[640px] text-[15.5px] leading-[24px] font-normal text-[#6B7280] md:text-[17px] md:leading-[26px]">
                     Learn modern UI/UX design step-by-step and create real website and app
                     <br className="hidden sm:inline" /> design using industry workflows.
-                </p>
+                </motion.p>
 
                 {/* Curved Date, Time & Duration Box with Clean Layered Shadow */}
-                <div className="mt-9 flex w-full max-w-[680px] flex-wrap items-center justify-center rounded-[24px] border border-[#E5E7EB]/80 bg-white px-5 py-5 shadow-[0_12px_32px_rgba(15,23,42,0.08),0_2px_6px_rgba(15,23,42,0.04)] sm:flex-nowrap sm:divide-x sm:divide-[#E5E7EB]">
+                <motion.div 
+                initial={{ opacity: 0, y: 40, scale: 0.95 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                transition={{ duration: 0.8, delay: 0.8, ease: "easeOut" }}
+                className="mt-9 flex w-full max-w-[680px] flex-wrap items-center justify-center rounded-[24px] border border-[#E5E7EB]/80 bg-white px-5 py-5 shadow-[0_12px_32px_rgba(15,23,42,0.08),0_2px_6px_rgba(15,23,42,0.04)] sm:flex-nowrap sm:divide-x sm:divide-[#E5E7EB]">
                     <div className="flex w-full flex-col items-center px-5 py-2 sm:w-auto sm:flex-1 sm:py-0">
                         <span className="text-[13.5px] leading-[18px] font-normal text-[#6B7280] md:text-[14px]">
                             Date of Master Class
@@ -70,7 +87,7 @@ export default function HeroSection() {
                             1 Hour/Day
                         </span>
                     </div>
-                </div>
+                </motion.div>
 
                 {/* CTA Button */}
                 <a

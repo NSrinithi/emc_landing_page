@@ -1,5 +1,6 @@
 import { ChevronUp, ChevronDown, Clock, Video } from "lucide-react";
 import { useState } from "react";
+import { motion } from "framer-motion";
 function Learning() {
     const [activeModule, setActiveModule] = useState(null);
     const learningModules = [
@@ -143,8 +144,16 @@ function Learning() {
                 </p>
             </header>
             <div className="mx-auto max-w-5xl gap-2 border rounded-xl border-gray-200 mt-8">
-                {learningModules.map((module) => (
-                    <article key={module.id} className="border-b border-gray-200">
+                {learningModules.map((module,index) => (
+                    <motion.article
+                    initial={{ opacity: 0, y: 25 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{
+                        duration: 0.5,
+                        delay: index * 0.1
+                    }}
+                     key={module.id} className="border-b border-gray-200">
                         <button onClick={() => toggleModule(module.id)} className="cursor-pointer w-full flex justify-between items-center px-3 md:px-4 py-4 md:py-3">
                             <div className="flex flex-row items-center gap-2 sm:gap-3 flex-1 min-w-0">
                                 {activeModule === module.id ? <ChevronUp size={20} className="shrink-0"/> : <ChevronDown size={20} className="shrink-0" />}
@@ -176,7 +185,7 @@ function Learning() {
                                 </ul>
                             </div>
                         )}
-                    </article>
+                    </motion.article>
                 ))}
             </div>
             <div className="flex mt-8 justify-center">

@@ -8,6 +8,7 @@ import Instagram from '../assets/soc-link(4).png';
 import YouTube from '../assets/soc-link(5).png';
 import Victory from '../assets/Victory.png'
 import Arrow from '../assets/Arrow 1.png'
+import { motion } from 'framer-motion';
 
 function Footer(){
 
@@ -16,7 +17,12 @@ function Footer(){
         <div className=' font-[Inter] px-4 md:px-8 lg:px-10 text-white'>
 
             {/* Heading */}
-            <div className='relative'>
+            <motion.div 
+            className='relative'
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}>
             <h1 className='py-5 leading-tight text-[min(7vw,7rem)] text-center font-semibold text-[#3c372b]'>
                 <span className='whitespace-nowrap'>ERROR MAKES</span>{' '} 
                 <span className='whitespace-nowrap'>CLE
@@ -29,12 +35,17 @@ function Footer(){
                 ER
                 </span>
             </h1>
-            </div>
+            </motion.div>
             
             <div className='flex flex-col text-sm md:text-base lg:flex-row justify-between items-start gap-8 mx-4 md:mx-8 lg:mx-20'>
 
             {/* links */}
-            <section className='grid grid-cols-2 md:grid-cols-4 w-full gap-x-6 gap-y-8 lg:flex-1'>
+            <motion.section 
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+            className='grid grid-cols-2 md:grid-cols-4 w-full gap-x-6 gap-y-8 lg:flex-1'>
                 <article className='flex flex-col gap-2'>
                     <a href="#" className='font-semibold hover:text-taupe-500'>Product</a>
                     <a href="#" className='font-semibold hover:text-taupe-500'>Sitemap</a>
@@ -68,7 +79,7 @@ function Footer(){
                     <a href="#" className='font-semibold hover:text-taupe-500'>Web design</a>
                     <a href="#" className='font-semibold hover:text-taupe-500'>Refund policy</a>
                 </article>
-            </section>
+            </motion.section>
 
             {/* Badges */}
             <section className='grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 w-full lg:w-72 font-semibold'>

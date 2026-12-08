@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import img1 from "../assets/image1.png";
 import img2 from "../assets/image2.png";
 import img3 from "../assets/image3.png";
@@ -6,6 +7,28 @@ import img5 from "../assets/image5.png";
 import img6 from "../assets/image6.png";
 import Card from "./Card.jsx";
 function Achievements() {
+    const containerVariants = {
+        hidden: { opacity: 0 },
+        visible: {
+            opacity: 1,
+            transition: {
+                staggerChildren: 0.2,
+            },
+        },
+    };
+
+    const cardVariants = {
+        hidden: { opacity: 0, y: 40 },
+        visible: {
+            opacity: 1,
+            y: 0,
+            transition: {
+               duration: 0.6,
+               ease: "easeOut",
+            },
+        },
+    };
+
     const cards=[{
             id:1,
             image:img1,
@@ -43,11 +66,18 @@ function Achievements() {
                 <h1 className="text-2xl md:text-4xl font-bold mb-4">What You'll Achieve in 21 Days!!</h1>
                 <p>A complete, structured, and practical learning experience designed to help you go from <br/>beginner to job-ready full-stack developer with full clarity and confidence.</p>
             </header>
-            <div className="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-6">
+            <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }} 
+            className="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-6">
                 {cards.map((card)=>(
-                    <Card key={card.id} image={card.image} title={card.title} description={card.description}/>
+                    <motion.div key={card.id} variants={cardVariants}>
+                        <Card image={card.image} title={card.title} description={card.description}/>
+                    </motion.div>
                 ))}
-            </div>
+            </motion.div>
         </section>
     )
 }
